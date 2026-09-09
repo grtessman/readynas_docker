@@ -6,6 +6,7 @@
   <RequireReboot>0</RequireReboot>
   <ConfigURL/>
   <LaunchURL/>
+  <LogoURL>/apps/docker-cli-rnapp/logo.png</LogoURL>
   <ReservePort/>
   <DebianPackage>docker-cli-rnapp</DebianPackage>
   <ServiceName>docker.service</ServiceName>
